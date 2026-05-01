@@ -10,6 +10,14 @@ Traditional cross-chain swaps rely on complex multi-sig bridges or centralized e
 - **Trustless Verification**: Instead of relying on an oracle, our contract queries the `IBitcoinKit` precompile to mathematically prove a Bitcoin payment occurred.
 - **Bitcoin Security**: Settling on Hemi means inheriting the security of both Ethereum and Bitcoin via Hemi's Proof-of-Proof (PoP) consensus.
 
+## Hemi Mainnet Deployments
+
+| Contract | Address |
+| :--- | :--- |
+| **BitDEX** (Escrow) | `0x98c039CB514e5beFBBd0EE4F70E595597186ba27` |
+| **USDC.e** (Bridged USDC) | `0xad11a8beb98bbf61dbb1aa0f6d6f2ecd87b35afa` |
+| **Hemi Bitcoin Kit** (hBK) | `0x7007dd1C09527B92AEcd8Ae6570B73d09E0B8F12` |
+
 ## Core Architecture
 
 The BitDEX flow is split into three main phases:
