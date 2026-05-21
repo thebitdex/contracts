@@ -1,6 +1,6 @@
 # BitDEX: Non-Custodial Bitcoin DEX on Hemi
 
-BitDEX is a trustless, non-custodial decentralized exchange built on the Hemi Network. It enables users to securely swap native Bitcoin for EVM assets (like USDC) without ever relinquishing control of their private keys to a bridge or centralized custodian.
+BitDEX is a trustless, non-custodial decentralized exchange built on the Hemi Network. It enables users to securely swap native Bitcoin for EVM assets (like USDC) without ever relinquishing control to a bridge or centralized custodian.
 
 ## Why Hemi?
 
